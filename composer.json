@@ -1,0 +1,23 @@
+{
+    "name": "novay/icaptcha",
+    "description": "Custom Image Captcha Package for Laravel.",
+    "type": "laravel-package",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Novay\\Icaptcha\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Novay\\Icaptcha\\IcaptchaServiceProvider"
+            ],
+            "aliases": {
+                "Icaptcha": "Novay\\Icaptcha\\Facades\\Icaptcha"
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "require": {}
+}
