@@ -102,8 +102,8 @@ class CaptchaGenerator
 
         // Buat string tampilan (misalnya 'Y_g_a_k_a_r_t_a')
         // Ini adalah teks yang akan digambar.
-        // $display = preg_replace('/[aeiou]/i', '_', $city); 
-        $display = $city; 
+        $display = preg_replace('/[aeiou]/i', '_', $city); 
+        // $display = $city; 
         
         return [
             'display_text' => $display,
